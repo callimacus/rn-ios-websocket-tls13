@@ -24,6 +24,6 @@ The server logs every handshake it refuses, and the TLS version of every connect
 
 ## With the fix
 
-[react/react-native PR](#) makes `wss://` use URLSession. Against the same TLS 1.3-only server the
+Issue [react/react-native#61180](https://github.com/react/react-native/issues/61180); fix [react/react-native#61181](https://github.com/react/react-native/pull/61181) makes `wss://` use URLSession. Against the same TLS 1.3-only server the
 WebSocket opens and the server logs `websocket open over TLSv1.3`; with `--tls12` it also picks TLS 1.3.
 Screenshots: [`rn-0.89.1.png`](screenshots/rn-0.89.1.png), [`with-fix.png`](screenshots/with-fix.png).
